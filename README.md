@@ -12,9 +12,9 @@ Repositori ini terorganisasi ke dalam 6 folder utama yang masing-masing memuat f
 
 1. Aljabar
 
-Komputasi simbolik dan numerik untuk persamaan serta sistem persamaan aljabar.
+- Komputasi simbolik dan numerik untuk persamaan serta sistem persamaan aljabar.
 
-Operasi matriks, vektor, determinan, nilai eigen, dan polinomial.
+- Operasi matriks, vektor, determinan, nilai eigen, dan polinomial.
  
 
 2. Plot 2D
@@ -25,28 +25,28 @@ Operasi matriks, vektor, determinan, nilai eigen, dan polinomial.
 
 3. Plot 3D
 
-Pembuatan grafik permukaan (surface) dan kurva tiga dimensi (3D).
+- Pembuatan grafik permukaan (surface) dan kurva tiga dimensi (3D).
 
-Visualisasi fungsi multivariabel dan objek bangun ruang.
+- Visualisasi fungsi multivariabel dan objek bangun ruang.
 
 
 4. Geometri
 
-Eksplorasi konsep geometri analitik dan Euclidean menggunakan EMT.
+- Eksplorasi konsep geometri analitik dan Euclidean menggunakan EMT.
 
-Perhitungan titik, garis, sudut, irisan kerucut, serta bangun datar/ruang.
+- Perhitungan titik, garis, sudut, irisan kerucut, serta bangun datar/ruang.
 
 5. Kalkulus
 
-Komputasi simbolik dan numerik untuk limit, turunan (diferensial), dan integral.
+- Komputasi simbolik dan numerik untuk limit, turunan (diferensial), dan integral.
 
-Aplikasi kalkulus dalam penyelesaian persamaan, deret, dan optimasi.
+- Aplikasi kalkulus dalam penyelesaian persamaan, deret, dan optimasi.
 
 6. Statistika
 
-Pengolahan data statistika deskriptif (mean, median, varians, standar deviasi).
+- Pengolahan data statistika deskriptif (mean, median, varians, standar deviasi).
 
-Visualisasi distribusi data, peluang, serta analisis regresi.
+- Visualisasi distribusi data, peluang, serta analisis regresi.
 
 Perangkat Lunak yang Digunakan
 
